@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Mini App</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- টেলিগ্রামের Web App স্ক্রিপ্ট -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <!-- Monetag-এর ভেরিফিকেশন কোড (meta tag) যদি থাকে, এখানে যুক্ত করুন -->
+    <!-- مثال: <meta name="monetag" content="a1b2c3d4e5f6g7h8i9j0" /> -->
+
+</head>
+<body>
+
+    <div class="container">
+        <!-- Profile Section -->
+        <header class="profile-section">
+            <img id="user-photo" src="https://i.ibb.co/2kr3tHb/user-icon.png" alt="User Photo">
+            <h1 id="user-name">Welcome, User!</h1>
+            <p>We are glad to see you here.</p>
+        </header>
+
+        <!-- Balance Section -->
+        <section class="balance-card">
+            <h2>Your Balance</h2>
+            <p id="balance-amount">💎 1,250</p>
+        </section>
+
+        <!-- Tasks Section -->
+        <section class="tasks-section">
+            <h2>Available Tasks</h2>
+            <div class="task-list">
+                <div class="task-item">
+                    <p>✅ Join our Telegram Channel</p>
+                    <button class="task-button">Go</button>
+                </div>
+                <div class="task-item">
+                    <p>👍 Follow us on X (Twitter)</p>
+                    <button class="task-button">Go</button>
+                </div>
+                <div class="task-item">
+                    <p>🎁 Claim Daily Bonus</p>
+                    <button class="task-button claim-button">Claim</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Advertisement Placeholder -->
+        <!-- এই সেকশনটি এখন আর দরকার নেই কারণ মনিটেগের কোড সরাসরি বিজ্ঞাপন দেখাবে -->
+        <!-- 
+        <div class="ad-placeholder">
+            <p>Advertisement</p>
+        </div> 
+        -->
+
+        <!-- Admin Panel (শুধুমাত্র অ্যাডমিন দেখতে পাবে) -->
+        <div id="admin-panel" style="display:none;">
+            <hr>
+            <h2>Admin Controls</h2>
+            <button>Give Bonus to All</button>
+            <button>Check System Status</button>
+        </div>
+    </div>
+
+    <!-- ======================================================= -->
+    <!-- আপনার দেওয়া Monetag-এর বিজ্ঞাপন কোডটি এখানে যুক্ত করা হয়েছে -->
+    <script src='//libtl.com/sdk.js' data-zone='9760960' data-sdk='show_9760960'></script>
+    <!-- ======================================================= -->
+
+
+    <script src="app.js"></script>
+</body>
+</html>
